@@ -1,0 +1,1 @@
+Learned how Agile velocity measures completed work per iteration and how burndown charts track progress toward completion.
